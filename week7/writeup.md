@@ -9,7 +9,7 @@ Fill out all of the `TODO`s in this file.
 
 ## Submission Details
 
-Name: **TODO** \
+Name: **Firda Khoirunisa** \
 SUNet ID: **TODO** \
 Citations: **TODO**
 
